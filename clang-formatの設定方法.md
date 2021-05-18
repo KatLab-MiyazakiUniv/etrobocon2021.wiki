@@ -56,7 +56,7 @@ Plugin 'rhysd/vim-clang-format'
 ```
 追記したら，ノーマルモードで`:PluginInstall`を入力します．これでプラグインのインストールが完了です．
 
-最後に，自動フォーマットの設定を`~/.vimrc`に以下を追加します．
+最後に，自動フォーマットの設定を`~/.vimrc`に以下を追記します．
 ```
 autocmd FileType cpp ClangFormatAutoEnable
 ```
