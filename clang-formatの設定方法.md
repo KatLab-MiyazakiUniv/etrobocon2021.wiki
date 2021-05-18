@@ -70,3 +70,5 @@ autocmd FileType cpp ClangFormatAutoEnable
 [vscodeのC++用コード整形設定(clang-formatの設定)](https://fastapple.hatenablog.com/entry/vscode/clang-format)
 
 [VisualStudioCodeに自動整形機能があった](https://qiita.com/maron8676/items/017cd830ab0c5fb8bcac)
+
+[C言語のソースコードをvimで自動整形する]{https://blog.lorentzca.me/auto-formatting-clang-with-vim/)
