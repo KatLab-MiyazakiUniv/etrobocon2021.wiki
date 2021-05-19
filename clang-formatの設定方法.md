@@ -1,5 +1,5 @@
 # ClangFormatとは
-[ClangFormat](https://clang.llvm.org/docs/ClangFormat.html)(クラン・フォーマット)とは、C/C++/C#/Java/JavaScriptなどのソースコードを整形(フォーマット)するツールです。
+[ClangFormat](https://clang.llvm.org/docs/ClangFormat.html) (クラン・フォーマット) とは、C/C++/C#/Java/JavaScriptなどのソースコードを整形(フォーマット)するツールです。
 
 「.clang-format」というファイルに、詳細な書式設定を記述し、この書式設定に従ってソースコードをフォーマットします。
 
