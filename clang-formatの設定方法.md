@@ -3,7 +3,8 @@
 
 「.clang-format」というファイルに、詳細な書式設定を記述し、この書式設定に従ってソースコードをフォーマットします。
 
-# VSCodeの場合
+# 設定方法
+## VSCodeの場合
 まず，C++のプラグインをインストールします．
 
 https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools
@@ -38,7 +39,7 @@ VSCodeのショートカットキー<kbd>ctrl</kbd> + <kbd>,</kbd>（Macの場�
 
 この設定は，プロジェクト内の.clang-formatファイルにしたがって整形します．
 
-# Vimの場合
+## Vimの場合
 まず，clang-formatをインストールします．
 
 Ubuntuの場合は以下を実行．
@@ -68,7 +69,7 @@ autocmd FileType cpp ClangFormatAutoEnable
 これで，`:w`で保存したときに自動整形してくれるはずです．
 
 ---
-### 参考資料
+# 参考資料
 [C/C++ for Visual Studio Code (Preview)](https://code.visualstudio.com/docs/languages/cpp)
 
 [vscodeのC++用コード整形設定(clang-formatの設定)](https://fastapple.hatenablog.com/entry/vscode/clang-format)
